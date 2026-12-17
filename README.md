@@ -1,5 +1,7 @@
 # Learning Lab
 
+[![Live demo](https://img.shields.io/badge/Live_demo-open-brightgreen?style=for-the-badge)](https://thepoeticheartishope.github.io/LearningLab/)
+
 Small lab for testing learning-game mechanics one at a time, before any of
 them goes into a game.
 
